@@ -144,3 +144,134 @@ footer h3 {
         width: 100%;
     }
 }
+
+/* Interior page styling */
+
+.page-content {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.page-content h2 {
+    color: #c8102e;
+}
+
+/* Booking form styling */
+
+#bookingForm {
+    max-width: 600px;
+    margin: 25px auto;
+    padding: 25px;
+    background-color: #202020;
+    color: #ffffff;
+    border: 1px solid #444;
+    border-radius: 8px;
+}
+
+#bookingForm label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+#bookingForm input,
+#bookingForm select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    margin-bottom: 20px;
+    background-color: #383838;
+    color: #ffffff;
+    color-scheme: dark;
+    border: 1px solid #666;
+    border-radius: 5px;
+    font: inherit;
+}
+
+#bookingForm .button {
+    border: none;
+    cursor: pointer;
+    margin: 5px 5px 5px 0;
+}
+
+#bookingMessage {
+    font-weight: bold;
+}
+
+/* FAQ styling */
+
+details {
+    background-color: #202020;
+    color: #ffffff;
+    border: 1px solid #444;
+    border-radius: 6px;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+}
+
+summary {
+    font-weight: bold;
+    color: #c8102e;
+    cursor: pointer;
+}
+
+details p {
+    margin-bottom: 0;
+}
+
+/* Information cards */
+
+.info-card {
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+}
+
+.info-card h3 {
+    color: #c8102e;
+    margin-top: 0;
+}
+
+/* Building map */
+
+.building-map {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin: 25px 0;
+}
+
+.building-map div {
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    padding: 25px 10px;
+    text-align: center;
+}
+
+.building-map .hallway {
+    grid-column: 1 / -1;
+    background-color: #c8102e;
+    color: white;
+}
+
+.page-content a:not(.button) {
+    color: #c8102e;
+}
+
+@media (max-width: 600px) {
+    .building-map {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Campus image */
+
+.campus-image {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin: 20px 0;
+}
