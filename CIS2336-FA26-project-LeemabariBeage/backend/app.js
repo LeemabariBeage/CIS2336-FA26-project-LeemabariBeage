@@ -1,5 +1,6 @@
 const express = require("express");
 const path = require("path");
+const bookingRoutes = require("./routes/bookingRoutes");
 
 const app = express();
 const PORT = 8080;
@@ -10,6 +11,9 @@ app.use(express.json());
 
 // Serve the frontend files
 app.use(express.static(path.join(__dirname, "../frontend")));
+
+// Connect the booking routes
+app.use(bookingRoutes);
 
 // Start the server
 app.listen(PORT, function() {

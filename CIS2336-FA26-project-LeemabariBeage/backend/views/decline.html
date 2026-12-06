@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Declined</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <header>
+        <h1>UH Sugar Land Student Center</h1>
+    </header>
+
+    <main class="page-content">
+        <h2>Booking Declined</h2>
+
+        <p id="declineMessage"></p>
+
+        <p>Please review your reservation details and try again.</p>
+
+        <p><a href="/booking.html">Return to Booking Form</a></p>
+        <p><a href="/index.html">Return to Homepage</a></p>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 UH Sugar Land Student Center - Student Project</p>
+    </footer>
+
+    <script>
+        const params = new URLSearchParams(window.location.search);
+        const reason = params.get("reason");
+
+        const messages = {
+            missing: "Please complete all required fields.",
+            room: "Please select a valid study room.",
+            email: "Please enter a valid email address.",
+            date: "Please select a future reservation date and time.",
+            time: "Please enter a valid date and time range. The end time must be after the start time.",
+            unavailable: "The selected room is unavailable during the requested time."
+        };
+
+        document.getElementById("declineMessage").textContent =
+            messages[reason] || "Your reservation could not be completed.";
+    </script>
+</body>
+</html>
